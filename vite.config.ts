@@ -13,6 +13,7 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  base: './',
 
   resolve: {
     alias: {
