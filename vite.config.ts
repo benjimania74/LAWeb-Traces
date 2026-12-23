@@ -25,5 +25,7 @@ export default defineConfig({
       "@images": resolve("src/assets/images"),
       "@features": resolve("src/features")
     }
-  }
+  },
+
+  envPrefix: ["APP_"]
 })
