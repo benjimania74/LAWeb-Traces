@@ -6,7 +6,7 @@ Système de visualisation de traces pour LAWeb
 
 |  Variable   |  Description |
 | :---------: | :----------- |
-| `BASE_PATH` | Chemin de base de l'application (Si l'application est à l'adresse `http://mon.site/app`, le chemin de base est `/app`). Si le champ n'est pas renseigné, la valeur par défaut sera `/`. |
+| `APP_BASE_PATH` | Chemin de base de l'application (Si l'application est à l'adresse `http://mon.site/app`, le chemin de base est `/app`). Si le champ n'est pas renseigné, la valeur par défaut sera `/`. |
 
 ## Déploiement
 
