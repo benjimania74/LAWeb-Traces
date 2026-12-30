@@ -22,7 +22,8 @@ export default defineConfig({
       "@pages": resolve("src/pages"),
       "@fonts": resolve("src/fonts"),
       "@images": resolve("src/assets/images"),
-      "@features": resolve("src/features")
+      "@features": resolve("src/features"),
+      "@utils": resolve("src/utils")
     }
   }
 })

@@ -29,7 +29,8 @@
       "@pages/*": ["./src/pages/*"],
       "@fonts/*": ["./src/assets/fonts/*"],
       "@images/*": ["./src/assets/images/*"],
-      "@features/*": ["./src/features/*"]
+      "@features/*": ["./src/features/*"],
+      "@utils/*": ["./src/utils/*"]
     }
   },
   "include": ["src"]
