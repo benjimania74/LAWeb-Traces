@@ -1,0 +1,15 @@
+.composantGroupe>p:first-child {
+    cursor: pointer;
+}
+
+.composantGroupe.pliee>p.cachable {
+    display: none;
+}
+
+.composantGroupe.pliee>p>b {
+    display: inline;
+}
+
+.composantGroupe>p>b {
+    display: none;
+}
