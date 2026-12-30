@@ -14,26 +14,39 @@ function Editeur() {
                 </button>
             </div>
             <div>
-                {
-                groupes.map(grp => {
-                    return (
-                        <div key={grp.nom}>
-                            <h4>{grp.nom}</h4>
-                            <div>
+                <h3>Groupes de cartes:</h3>
+                <ul>
+                    {
+                    groupes.map(grp => {
+                        return (
+                            <li>
                                 {
-                                    grp.cartes.map(carte => {
-                                        return (
-                                            <p key={`${grp.nom}${carte.idCarte}`}>
-                                                {`${carte.nom} (id: ${carte.idCarte} ; carte: ${carte.fichier ?? "AUCUNE"})`}
-                                            </p>
-                                        );
-                                    })
+                                grp.cartes.length == 1 
+                                ? (
+                                    <h4>{`${grp.cartes[0].nom} (id: ${grp.cartes[0].idCarte} ; carte: ${grp.cartes[0].fichier ?? "AUCUNE"})`}</h4>
+                                )
+                                : (
+                                    <div key={grp.nom}>
+                                        <h4>{grp.nom}</h4>
+                                        <div>
+                                            {
+                                                grp.cartes.map(carte => {
+                                                    return (
+                                                        <p key={`${grp.nom}${carte.idCarte}`}>
+                                                            {`${carte.nom} (id: ${carte.idCarte} ; carte: ${carte.fichier ?? "AUCUNE"})`}
+                                                        </p>
+                                                    );
+                                                })
+                                            }
+                                        </div>
+                                    </div>
+                                )
                                 }
-                            </div>
-                        </div>
-                    );
-                })
-                }
+                            </li>
+                        );
+                    })
+                    }
+                </ul>
             </div>
         </div>
     );
