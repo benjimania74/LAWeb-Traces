@@ -4,6 +4,8 @@ Système de visualisation de traces pour LAWeb
 
 ## Variables d'environnement
 
+Les variables d'environnement sont à renseigner dans le fichier `.env` (voir `.env.example`).
+
 |  Variable   |  Description |
 | :---------: | :----------- |
 | `APP_BASE_PATH` | Chemin de base de l'application (Si l'application est à l'adresse `http://mon.site/app`, le chemin de base est `/app`). Si le champ n'est pas renseigné, la valeur par défaut sera `/`. |
