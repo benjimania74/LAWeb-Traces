@@ -1,0 +1,12 @@
+:root {
+    --white: #FDECEF;
+    --black: #0A100D;
+    --dark-grey: #1E1E24;
+    --red: #EA526F;
+    --green: #41DD41;
+}
+
+body {
+    margin: 0;
+    background-color: var(--white);
+}

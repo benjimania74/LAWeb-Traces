@@ -1,0 +1,21 @@
+#editeur {
+    margin-left: 2vw;
+    margin-right: 2vw;
+}
+
+#editeur-bandeau {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+
+    color: var(--dark-grey);
+}
+
+#editeur-bandeau>h2 {
+    font-size: 50px;
+}
+
+#editeur-bandeau>button {
+    font-size: 30px;
+}
